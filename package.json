@@ -1,0 +1,54 @@
+{
+  "name": "dsh-karpathy-auto",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Karpathy-inspired coding guidelines for DeepSeek Harness, activated once a session shows coding intent and then kept in the resident system prompt so history compression cannot drop them.",
+  "license": "MIT",
+  "author": "songludan (adapted from forrestchang's dsh-karpathy-guidelines)",
+  "homepage": "https://github.com/MrMingZhang/dsh-karpathy-auto#readme",
+  "bugs": {
+    "url": "https://github.com/MrMingZhang/dsh-karpathy-auto/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MrMingZhang/dsh-karpathy-auto.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "check.mjs",
+    "cordis.patch.yml",
+    "skill",
+    "locale",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node check.mjs"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "karpathy",
+    "guidelines",
+    "system-prompt"
+  ]
+}
