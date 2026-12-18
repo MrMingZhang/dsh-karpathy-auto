@@ -12,7 +12,8 @@ const text = (value) => typeof value === 'string' && value.trim() !== ''
 const user = (value) => ({ source: { kind: 'user' }, content: [{ type: 'text', text: value }] })
 
 const pkg = json('./package.json')
-assert.equal(pkg.name, 'dsh-karpathy-auto')
+assert.equal(pkg.name, '@mrmingzhang/dsh-karpathy-auto')
+assert.equal(pkg.publishConfig?.access, 'public', 'scoped package must publish publicly')
 assert.equal(pkg.type, 'module')
 assert.equal(pkg.exports['.'], './index.js')
 assert.equal(pkg.exports['./client'], './client.js')
@@ -206,8 +207,8 @@ globalThis.window = {
 }
 new Function(read('./client.js'))()
 delete globalThis.window
-assert.equal(clientModule.id, 'dsh-karpathy-auto')
-assert.equal(clientModule.exports.name, 'dsh-karpathy-auto')
+assert.equal(clientModule.id, pkg.name)
+assert.equal(clientModule.exports.name, pkg.name)
 assert.deepEqual(clientModule.exports.inject, ['slots', 'locale'])
 
 const mutations = []
@@ -246,7 +247,7 @@ for (const key of Object.keys(dictionaries.value.en)) {
   assert.ok(text(dictionaries.value.zh[key]), `Chinese dictionary is missing ${key}`)
 }
 assert.equal(slot.spec.name, 'plugins.bundle.config')
-assert.equal(slot.spec.key, 'dsh-karpathy-auto')
+assert.equal(slot.spec.key, pkg.name)
 assert.equal(slot.spec.locale, 'karpathy-auto')
 const injected = slot.spec.inject()
 assert.equal(typeof injected.hooks.karpathyConfig.getSnapshot, 'function')

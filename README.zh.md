@@ -1,4 +1,4 @@
-# dsh-karpathy-auto
+# @mrmingzhang/dsh-karpathy-auto
 
 [English](README.md) · 简体中文
 
@@ -13,6 +13,10 @@
 需要满足 `^0.3.0-rc.1` 的 DSH（已在 0.3.0-rc.2 上验证）。
 
 ```sh
+# 从 npm 安装
+dsh plugin --profile web add @mrmingzhang/dsh-karpathy-auto
+dsh plugin --profile dsh-tui add @mrmingzhang/dsh-karpathy-auto
+
 # 从 GitHub 安装到对应 profile
 dsh plugin --profile web add github:MrMingZhang/dsh-karpathy-auto
 dsh plugin --profile dsh-tui add github:MrMingZhang/dsh-karpathy-auto
@@ -45,7 +49,7 @@ web 与 TUI profile 相互独立，用到哪个就装到哪个。如果该 profi
 
 ```yaml
 - id: karpathy-auto
-  name: dsh-karpathy-auto
+  name: '@mrmingzhang/dsh-karpathy-auto'
   config:
     triggerMode: auto
     customKeywords:

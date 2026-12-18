@@ -1,9 +1,12 @@
 {
-  "name": "dsh-karpathy-auto",
-  "version": "0.4.0",
+  "name": "@mrmingzhang/dsh-karpathy-auto",
+  "version": "0.4.1",
   "description": "Karpathy-inspired coding guidelines for DeepSeek Harness, activated once a session shows coding intent (built-in and/or custom keywords and regexes, configurable in plugin settings) and then kept in the resident system prompt so history compression cannot drop them.",
   "license": "MIT",
   "author": "MrMingZhang",
+  "publishConfig": {
+    "access": "public"
+  },
   "packageManager": "pnpm@11.18.0",
   "homepage": "https://github.com/MrMingZhang/dsh-karpathy-auto#readme",
   "bugs": {

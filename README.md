@@ -1,4 +1,4 @@
-# dsh-karpathy-auto
+# @mrmingzhang/dsh-karpathy-auto
 
 English · [简体中文](README.zh.md)
 
@@ -13,6 +13,10 @@ A DeepSeek Harness (DSH) bundle that packages the coding guidelines from [`multi
 Requires a DSH version satisfying `^0.3.0-rc.1` (verified on DSH 0.3.0-rc.2).
 
 ```sh
+# From npm
+dsh plugin --profile web add @mrmingzhang/dsh-karpathy-auto
+dsh plugin --profile dsh-tui add @mrmingzhang/dsh-karpathy-auto
+
 # From GitHub (into whichever profile you use)
 dsh plugin --profile web add github:MrMingZhang/dsh-karpathy-auto
 dsh plugin --profile dsh-tui add github:MrMingZhang/dsh-karpathy-auto
@@ -45,7 +49,7 @@ The same values can be written by hand in the profile patch (useful for TUI prof
 
 ```yaml
 - id: karpathy-auto
-  name: dsh-karpathy-auto
+  name: '@mrmingzhang/dsh-karpathy-auto'
   config:
     triggerMode: auto
     customKeywords:

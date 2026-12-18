@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: 'dsh-karpathy-auto',
+  id: '@mrmingzhang/dsh-karpathy-auto',
   factory: (require) => {
     const module = { exports: {} }
     const exports = module.exports
@@ -10,7 +10,7 @@ window.__ModuleLoader__.load({
 
     const NS = 'karpathy-auto'
     const ENTRY_ID = 'karpathy-auto'
-    const PACKAGE_NAME = 'dsh-karpathy-auto'
+    const PACKAGE_NAME = '@mrmingzhang/dsh-karpathy-auto'
     const FIELDS = ['triggerMode', 'customKeywords', 'customPatterns']
 
     const ZH = {
@@ -313,7 +313,7 @@ window.__ModuleLoader__.load({
     }
 
     function apply(ctx) {
-      ctx.effect(() => ctx.locale.register(NS, { zh: ZH, en: EN }), 'dsh-karpathy-auto: dictionaries')
+      ctx.effect(() => ctx.locale.register(NS, { zh: ZH, en: EN }), `${PACKAGE_NAME}: dictionaries`)
       const t = ctx.locale.bind(NS)
 
       // configForms is optional at activation: old or trimmed deployments simply
@@ -340,11 +340,11 @@ window.__ModuleLoader__.load({
                 mutate: (ops, revision) => form.mutate(ops, revision),
                 t,
               }),
-            }, SettingsCard))), 'dsh-karpathy-auto: plugins-page card')
+            }, SettingsCard))), `${PACKAGE_NAME}: plugins-page card`)
       })
     }
 
-    exports.name = 'dsh-karpathy-auto'
+    exports.name = '@mrmingzhang/dsh-karpathy-auto'
     exports.inject = ['slots', 'locale']
     exports.apply = apply
     return module.exports

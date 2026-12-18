@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.4.1] - 2026-12-18
+
+### Changed
+
+- Renamed the npm package from `dsh-karpathy-auto` to `@mrmingzhang/dsh-karpathy-auto` (new install spec; the unscoped package is deprecated). The GitHub `github:MrMingZhang/dsh-karpathy-auto` and local-path installs keep working unchanged.
+- Added `publishConfig.access: "public"` so the scoped package publishes publicly.
+
 ## [0.4.0] - 2026-12-18
 
 ### Added
