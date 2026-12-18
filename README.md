@@ -6,7 +6,7 @@ English · [简体中文](README.zh.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![DSH](https://img.shields.io/badge/dsh-%5E0.3.0--rc.1-blue)
 
-A DeepSeek Harness (DSH) bundle derived from [`dsh-karpathy-guidelines`](https://github.com/echo-ix/dsh-andrej-karpathy) (MIT). It registers the same `karpathy-guidelines` skill, and once a session shows coding intent it keeps the skill body in the resident system prompt so conversation-history compression cannot fold it away.
+A DeepSeek Harness (DSH) bundle that packages the coding guidelines from [`multica-ai/andrej-karpathy-skills`](https://github.com/multica-ai/andrej-karpathy-skills) (MIT). It registers the `karpathy-guidelines` skill, and once a session shows coding intent it keeps the skill body in the resident system prompt so conversation-history compression cannot fold it away.
 
 ## Install
 
@@ -57,4 +57,4 @@ The self-check validates the manifest, exports, bundle patch, skill headings, lo
 
 ## License
 
-MIT. Original skill text and icon from `dsh-karpathy-guidelines` by forrestchang / multica-ai contributors; see [`LICENSE`](LICENSE).
+MIT. Skill text from [`multica-ai/andrej-karpathy-skills`](https://github.com/multica-ai/andrej-karpathy-skills); see [`LICENSE`](LICENSE).

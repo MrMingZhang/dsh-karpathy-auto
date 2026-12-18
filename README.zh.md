@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![DSH](https://img.shields.io/badge/dsh-%5E0.3.0--rc.1-blue)
 
-面向 DeepSeek Harness（DSH）的编码准则插件，派生自 [`dsh-karpathy-guidelines`](https://github.com/echo-ix/dsh-andrej-karpathy)（MIT）。它注册同一个 `karpathy-guidelines` 技能；当会话出现编码意图后，把技能正文放进常驻系统提示词（system prompt），因此对话历史被上下文压缩后准则仍然生效。
+面向 DeepSeek Harness（DSH）的编码准则插件，内容来自 [`multica-ai/andrej-karpathy-skills`](https://github.com/multica-ai/andrej-karpathy-skills)（MIT）。它注册 `karpathy-guidelines` 技能；当会话出现编码意图后，把技能正文放进常驻系统提示词（system prompt），因此对话历史被上下文压缩后准则仍然生效。
 
 ## 安装
 
@@ -57,4 +57,4 @@ node check.mjs   # 或：npm test
 
 ## 许可证
 
-MIT。原始技能文本与图标来自 forrestchang / multica-ai contributors 的 `dsh-karpathy-guidelines`，详见 [`LICENSE`](LICENSE)。
+MIT。技能文本来自 [`multica-ai/andrej-karpathy-skills`](https://github.com/multica-ai/andrej-karpathy-skills)，详见 [`LICENSE`](LICENSE)。
