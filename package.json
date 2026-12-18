@@ -4,7 +4,7 @@
   "private": true,
   "description": "Karpathy-inspired coding guidelines for DeepSeek Harness, activated once a session shows coding intent and then kept in the resident system prompt so history compression cannot drop them.",
   "license": "MIT",
-  "author": "songludan (adapted from forrestchang's dsh-karpathy-guidelines)",
+  "author": "songludan",
   "homepage": "https://github.com/MrMingZhang/dsh-karpathy-auto#readme",
   "bugs": {
     "url": "https://github.com/MrMingZhang/dsh-karpathy-auto/issues"

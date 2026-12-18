@@ -21,7 +21,7 @@ dsh plugin --profile dsh-tui add github:MrMingZhang/dsh-karpathy-auto
 dsh plugin --profile web add file:/absolute/path/to/dsh-karpathy-auto
 ```
 
-Web and TUI profiles are independent; install it in each profile where you want it. Disable or remove the original `dsh-karpathy-guidelines` bundle in that profile first, since both register the same skill name. Restart or reload the hosting DSH profile after installing.
+Web and TUI profiles are independent; install it in each profile where you want it. If another bundle in that profile already registers the same `karpathy-guidelines` skill name, disable or remove it first. Restart or reload the hosting DSH profile after installing.
 
 ## Behavior
 

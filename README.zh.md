@@ -21,7 +21,7 @@ dsh plugin --profile dsh-tui add github:MrMingZhang/dsh-karpathy-auto
 dsh plugin --profile web add file:/absolute/path/to/dsh-karpathy-auto
 ```
 
-web 与 TUI profile 相互独立，用到哪个就装到哪个。安装前请先在该 profile 中禁用或移除原有的 `dsh-karpathy-guidelines` bundle——两者注册同名技能。安装后重启或重新加载 DSH profile。
+web 与 TUI profile 相互独立，用到哪个就装到哪个。如果该 profile 中已有其他 bundle 注册了同名的 `karpathy-guidelines` 技能，请先禁用或移除它。安装后重启或重新加载 DSH profile。
 
 ## 行为
 
