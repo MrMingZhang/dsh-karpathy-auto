@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Karpathy guidelines (resident for coding sessions)",
-    "description": "Once a session shows coding intent, keeps the karpathy-guidelines body in the resident system prompt: think before coding, keep the solution simple, make surgical changes, and work against verifiable success criteria. Chat-only sessions carry nothing extra; once activated, the rules stay active for the rest of that session outside conversation history, so context compression such as Billion-Context cannot remove them; the karpathy-guidelines skill remains available for explicit loading via /karpathy-guidelines."
+    "description": "Once a session shows coding intent, keeps the karpathy-guidelines body in the resident system prompt: think before coding, keep the solution simple, make surgical changes, and work against verifiable success criteria. Choose built-in plus custom or custom-only triggering, and edit your own keywords and regular expressions on the plugin's web settings page (applied immediately). Chat-only sessions carry nothing extra; once activated, the rules stay active for the rest of that session outside conversation history, so context compression such as Billion-Context cannot remove them; the karpathy-guidelines skill remains available for explicit loading via /karpathy-guidelines."
   }
 }

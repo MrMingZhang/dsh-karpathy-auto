@@ -1,8 +1,8 @@
 {
   "name": "dsh-karpathy-auto",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
-  "description": "Karpathy-inspired coding guidelines for DeepSeek Harness, activated once a session shows coding intent and then kept in the resident system prompt so history compression cannot drop them.",
+  "description": "Karpathy-inspired coding guidelines for DeepSeek Harness, activated once a session shows coding intent (built-in and/or custom keywords and regexes, configurable in plugin settings) and then kept in the resident system prompt so history compression cannot drop them.",
   "license": "MIT",
   "author": "MrMingZhang",
   "homepage": "https://github.com/MrMingZhang/dsh-karpathy-auto#readme",
@@ -16,11 +16,13 @@
   "type": "module",
   "exports": {
     ".": "./index.js",
+    "./client": "./client.js",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
   "files": [
     "index.js",
+    "client.js",
     "check.mjs",
     "cordis.patch.yml",
     "skill",
@@ -36,9 +38,18 @@
   },
   "dsh": {
     "manifestVersion": 1,
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    },
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.20.0"
   },
   "scripts": {
     "test": "node check.mjs"

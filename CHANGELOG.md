@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.4.0] - 2026-12-18
+
+### Added
+
+- Web plugin settings card (`触发规则` / `Trigger rules`): choose `auto` (built-in rules plus custom rules) or `custom` (custom rules only), and edit custom keywords and JavaScript regular expressions with live syntax validation.
+- `Config` schema with volatile `triggerMode`, `customKeywords` and `customPatterns` fields, so saved changes are read on the next claim or prompt assembly without reloading the plugin.
+
+### Changed
+
+- `hasCodingIntent(messages, options?)` accepts custom trigger settings while keeping the previous default behavior when called without them. Invalid regular expressions are skipped at runtime.
+- Added runtime dependency on `@deepseek-ai/schemastery` (with `pnpm-lock.yaml`) and the optional web client entry `./client`.
+
 ## [0.3.0] - 2026-12-17
 
 ### Added

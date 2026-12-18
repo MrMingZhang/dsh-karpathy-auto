@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Karpathy 编码准则（编码会话常驻）",
-    "description": "检测到编码意图后，把 karpathy-guidelines 的正文常驻在系统提示词（system prompt）中：先想再写、保持简单、外科手术式修改、以可验证目标推进。纯闲聊会话不启用；一旦启用，该会话后续回合持续生效且不进入对话历史，因此不会被 Billion-Context 等上下文压缩移除；同时仍注册 karpathy-guidelines 技能，可用 /karpathy-guidelines 显式加载。"
+    "description": "检测到编码意图后，把 karpathy-guidelines 的正文常驻在系统提示词（system prompt）中：先想再写、保持简单、外科手术式修改、以可验证目标推进。可在插件设置页选择「内置 + 自定义」或「仅自定义规则」，并编辑自己的关键词与正则表达式（保存后立即生效）。纯闲聊会话不启用；一旦启用，该会话后续回合持续生效且不进入对话历史，因此不会被 Billion-Context 等上下文压缩移除；同时仍注册 karpathy-guidelines 技能，可用 /karpathy-guidelines 显式加载。"
   }
 }
